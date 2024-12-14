@@ -1,1 +1,1 @@
-Welcome to the 30daysmapchallenge wiki!
+Welcome to the 30daysmapchallenge!
